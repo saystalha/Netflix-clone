@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Keyframe Animations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 8px;
+        }
+        p.desc {
+            color: #94a3b8;
+            margin-bottom: 40px;
+            max-width: 600px;
+            text-align: center;
+            line-height: 1.6;
+        }
+        .animation-track {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            height: 150px;
+            background: #1e293b;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding: 20px;
+        }
+        .animated-box {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            font-size: 14px;
+            color: #0f172a;
+            
+            /* Apply custom animation */
+            animation: moveRight 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes moveRight {
+            0% {
+                transform: translateX(0) rotate(0deg);
+                background: #10b981;
+            }
+            100% {
+                /* Translate up to 100% of track minus box width */
+                transform: translateX(calc(800px - 120px)) rotate(360deg);
+                background: #38bdf8;
+            }
+        }
+        
+        .code-snippet {
+            margin-top: 30px;
+            background: #0f172a;
+            border: 1px solid rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 13px;
+            color: #f1f5f9;
+            width: 100%;
+            max-width: 800px;
+        }
+        .code-snippet span {
+            color: #f472b6;
+        }
+        .code-snippet em {
+            color: #38bdf8;
+            font-style: normal;
+        }
+        @media (max-width: 800px) {
+            .animated-box {
+                animation: moveRightMobile 3s ease-in-out infinite alternate;
+            }
+            @keyframes moveRightMobile {
+                0% { transform: translateX(0) rotate(0deg); }
+                100% { transform: translateX(calc(100vw - 140px)) rotate(360deg); }
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Animations & Keyframes</h1>
+    <p class="desc">Demonstration of keyframe animation. The box moves horizontally and rotates 360 degrees using <code>@keyframes</code>, transitioning color smoothly from emerald to sky blue.</p>
+    
+    <div class="animation-track">
+        <div class="animated-box">Slide & Roll</div>
+    </div>
+
+    <div class="code-snippet">
+        <span>@keyframes</span> MoveBox {<br>
+        &nbsp;&nbsp;0% { <em>transform</em>: translateX(0px) rotate(0deg); }<br>
+        &nbsp;&nbsp;100% { <em>transform</em>: translateX(680px) rotate(360deg); }<br>
+        }
+    </div>
+</body>
+</html>

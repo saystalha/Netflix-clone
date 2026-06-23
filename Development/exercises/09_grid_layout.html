@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 8px;
+        }
+        p.desc {
+            color: #94a3b8;
+            margin-bottom: 30px;
+            max-width: 600px;
+            text-align: center;
+            line-height: 1.6;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            width: 100%;
+            max-width: 800px;
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .grid-item {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid #38bdf8;
+            color: #38bdf8;
+            padding: 30px 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        .grid-item:hover {
+            background: #38bdf8;
+            color: #0f172a;
+            transform: scale(1.02);
+        }
+        /* Item span styling matching the row/column dance exercise */
+        .span-2-cols {
+            grid-column: span 2;
+            background: rgba(244, 63, 94, 0.1);
+            border-color: #f43f5e;
+            color: #f43f5e;
+        }
+        .span-2-cols:hover {
+            background: #f43f5e;
+            color: white;
+        }
+        .span-2-rows {
+            grid-row: span 2;
+            background: rgba(16, 185, 129, 0.1);
+            border-color: #10b981;
+            color: #10b981;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .span-2-rows:hover {
+            background: #10b981;
+            color: #0f172a;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Grid Layout</h1>
+    <p class="desc">A demonstration of CSS Grid. Notice how columns and rows span multiple slots using <code>grid-column: span 2</code> and <code>grid-row: span 2</code>.</p>
+    
+    <div class="grid-container">
+        <div class="grid-item span-2-cols">1 (Spans 2 columns)</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item span-2-rows">3 (Spans 2 rows)</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+    </div>
+</body>
+</html>

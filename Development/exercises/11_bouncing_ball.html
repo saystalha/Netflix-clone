@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouncing Ball Physics Animation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 8px;
+        }
+        p.desc {
+            color: #94a3b8;
+            margin-bottom: 40px;
+            max-width: 600px;
+            text-align: center;
+            line-height: 1.6;
+        }
+        .container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            height: 400px;
+            background: #1e293b;
+            border-radius: 12px;
+            border: 2px dashed rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+        
+        /* Bouncing Ball using two separate keyframe tracks to achieve 2D motion */
+        .ball {
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle at 30% 30%, #fb7185, #e11d48);
+            border-radius: 50%;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            box-shadow: 0 10px 20px rgba(225, 29, 72, 0.4);
+            
+            /* X animation: linear movement. Y animation: ease-out bounce movement. */
+            animation: bounceX 6s linear infinite alternate, bounceY 1.2s ease-in infinite alternate;
+        }
+
+        .ball:hover {
+            background: radial-gradient(circle at 30% 30%, #34d399, #059669);
+            box-shadow: 0 10px 20px rgba(5, 150, 105, 0.4);
+            cursor: pointer;
+        }
+        
+        /* Horizontal Motion */
+        @keyframes bounceX {
+            0% {
+                left: 0%;
+            }
+            100% {
+                left: calc(100% - 60px);
+            }
+        }
+        
+        /* Vertical Motion (Simulating bounce gravity curve) */
+        @keyframes bounceY {
+            0% {
+                bottom: 0px;
+                height: 52px; /* Squash at bottom impact */
+                width: 68px;
+            }
+            15% {
+                height: 60px; /* Stretch on recovery */
+                width: 60px;
+                bottom: 30px;
+            }
+            100% {
+                bottom: 340px; /* Peak height */
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Bouncing Ball Animation</h1>
+    <p class="desc">By overlaying linear horizontal motion with ease-in vertical motion (simulating gravity and elastic squash/stretch on impact), we produce a realistic 2D bounce curve.</p>
+    
+    <div class="container">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>

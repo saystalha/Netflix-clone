@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sigma Web Developer page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(30, 41, 59, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        nav {
+            height: 70px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: 600;
+            color: #38bdf8;
+        }
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+        }
+        ul li a {
+            color: #f1f5f9;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        ul li a:hover {
+            color: #38bdf8;
+        }
+        main {
+            flex: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            padding: 40px 20px;
+        }
+        .layout-row {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        .panel {
+            background: #1e293b;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 30px;
+            flex: 1;
+            min-height: 300px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+        .panel h2 {
+            color: #f1f5f9;
+            margin-bottom: 15px;
+        }
+        .panel p {
+            line-height: 1.6;
+        }
+        .welcome-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0d9488);
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .welcome-banner h1 {
+            color: #fff;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+        .welcome-banner p {
+            color: #cbd5e1;
+            font-size: 16px;
+        }
+        .floating-action-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: #f97316;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            transition: all 0.3s;
+            border: none;
+            z-index: 99;
+        }
+        .floating-action-btn:hover {
+            transform: scale(1.1) rotate(90deg);
+            background-color: #ea580c;
+        }
+        footer {
+            background-color: #0f172a;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: #64748b;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+        @media (max-width: 768px) {
+            .layout-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">SigmaDev</div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="welcome-banner">
+            <h1>Welcome to Sigma Web Developer</h1>
+            <p>Mastering HTML, CSS, JavaScript, and backend integration.</p>
+        </div>
+        <div class="layout-row">
+            <div class="panel">
+                <h2>Learning Progress</h2>
+                <p>Developing fully functional pages from exercise models. Progressing through Flexbox, CSS Grid layouts, and custom animation curves to build real-world clones.</p>
+            </div>
+            <div class="panel">
+                <h2>Project Roadmap</h2>
+                <p>Enhancing standard developer modules, compiling code snippets, refining layouts, and building the interactive portal. Staging and committing in Git for portfolio deployment.</p>
+            </div>
+        </div>
+    </main>
+    <button class="floating-action-btn" onclick="alert('Floating action button clicked!')">+</button>
+    <footer>
+        <p>&copy; 2026 Sigma Web Developer. All rights reserved.</p>
+    </footer>
+</body>
+</html>

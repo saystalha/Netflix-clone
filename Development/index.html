@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Development Labs Directory</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+        }
+        h1 {
+            color: #38bdf8;
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+        p.subtitle {
+            color: #64748b;
+            margin-bottom: 40px;
+            text-align: center;
+            max-width: 600px;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .item-row {
+            background: #1e293b;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 20px 25px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s;
+            text-decoration: none;
+            color: inherit;
+        }
+        .item-row:hover {
+            transform: translateX(5px);
+            border-color: rgba(56, 189, 248, 0.3);
+            background: #243249;
+        }
+        .item-name {
+            font-weight: 600;
+            font-size: 17px;
+            color: #f1f5f9;
+        }
+        .item-type {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+        .type-project {
+            background-color: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+        }
+        .type-exercise {
+            background-color: rgba(56, 189, 248, 0.1);
+            color: #38bdf8;
+        }
+        .btn-back {
+            margin-top: 30px;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-back:hover {
+            color: #0ea5e9;
+        }
+    </style>
+</head>
+<body>
+    <h1>Development Directory</h1>
+    <p class="subtitle">Index of exercises and software clones constructed in this workspace.</p>
+
+    <div class="container">
+        <a href="ultraedit/index.html" class="item-row">
+            <span class="item-name">UltraEdit Clone Page</span>
+            <span class="item-type type-project">Project</span>
+        </a>
+        <a href="exercises/01_login_form.html" class="item-row">
+            <span class="item-name">01. Login & Registration Form</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/02_box_model.html" class="item-row">
+            <span class="item-name">02. Box Model & Box Sizing</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/03_css_selectors.html" class="item-row">
+            <span class="item-name">03. CSS Selector Hierarchy</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/04_flexbox_layout.html" class="item-row">
+            <span class="item-name">04. CSS Flexbox Center & Align</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/05_positioning.html" class="item-row">
+            <span class="item-name">05. Relative, Absolute & Fixed Positions</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/06_lago_di_armas.html" class="item-row">
+            <span class="item-name">06. Lago Di Armas Nature Card</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/07_media_queries.html" class="item-row">
+            <span class="item-name">07. Responsive Media Query Layouts</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/08_sigma_webdev.html" class="item-row">
+            <span class="item-name">08. Sigma Developer Homepage</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/09_grid_layout.html" class="item-row">
+            <span class="item-name">09. CSS Grid Alignment Details</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/10_animations.html" class="item-row">
+            <span class="item-name">10. CSS Slide & Rotate Animations</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/11_bouncing_ball.html" class="item-row">
+            <span class="item-name">11. Bouncing Ball Physics Simulation</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+        <a href="exercises/12_object_fit.html" class="item-row">
+            <span class="item-name">12. CSS Image Object-Fit Handling</span>
+            <span class="item-type type-exercise">Exercise</span>
+        </a>
+    </div>
+
+    <a href="../index.html" class="btn-back">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        Back to Central Portfolio
+    </a>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Web Development Portfolio - Showcasing premium design clones and interactive lab exercises.">
+    <title>Web Development Portfolio & Showcase Hub</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body class="dark-theme">
+    <header>
+        <div class="nav-container">
+            <a href="#" class="portfolio-logo">Dev<span>Showcase</span></a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#lab">Interactive Lab</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <!-- Light Mode Icon (Sun) -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <!-- Dark Mode Icon (Moon) -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open Mobile Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div id="mobileMenu" class="mobile-menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#lab">Interactive Lab</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-glow"></div>
+        <div class="container">
+            <div class="hero-text-wrapper">
+                <span class="hero-tag">Welcome to my Development Showcase</span>
+                <h1>Creative Frontend Engineer</h1>
+                <p class="hero-lead">Crafting responsive, pixel-perfect user interfaces, custom web animations, and premium landing page architectures. Browse my clones and play with standalone layouts below.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#lab" class="btn btn-outline">Explore Labs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Web Clones</h2>
+                <p>High-fidelity recreations of major consumer web layouts rebuilt with responsive UI components and enhanced logic.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: Netflix Clone -->
+                <div class="project-card card-netflix">
+                    <div class="card-glow"></div>
+                    <div class="project-info">
+                        <span class="proj-badge">Landing Page & Trailers</span>
+                        <h3>Netflix Pakistan</h3>
+                        <p>Fully redesigned landing page featuring dynamic carousels, responsive slider structures, an interactive FAQ accordion panel, and a custom trailer player modal.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3 Flex</span>
+                            <span>JavaScript DOM</span>
+                        </div>
+                        <a href="Netflix clone/net_index.html" target="_blank" class="project-link">
+                            Launch Project
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: UltraEdit Clone -->
+                <div class="project-card card-ultraedit">
+                    <div class="card-glow"></div>
+                    <div class="project-info">
+                        <span class="proj-badge">Product Download Page</span>
+                        <h3>UltraEdit Windows Clone</h3>
+                        <p>Restructured and polished software evaluation portal. Grid alignments highlight localized installers, platform selections (Mac/Linux), and download triggers.</p>
+                        <div class="project-tags">
+                            <span>CSS Grid</span>
+                            <span>Responsive Tables</span>
+                            <span>Modern Gradients</span>
+                        </div>
+                        <a href="Development/ultraedit/index.html" target="_blank" class="project-link">
+                            Launch Project
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Lab Section -->
+    <section id="lab" class="lab-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Interactive Exercise Labs</h2>
+                <p>Select any layout exercise to load it immediately in the sandbox preview window.</p>
+            </div>
+            
+            <div class="lab-wrapper">
+                <!-- Left: List of Exercises -->
+                <div class="lab-sidebar">
+                    <div class="lab-list">
+                        <button class="lab-item active" data-url="Development/exercises/01_login_form.html">
+                            <span class="lab-num">01</span>
+                            <span class="lab-title">Form Validation</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/02_box_model.html">
+                            <span class="lab-num">02</span>
+                            <span class="lab-title">Box Sizing Comparison</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/03_css_selectors.html">
+                            <span class="lab-num">03</span>
+                            <span class="lab-title">CSS Selectors</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/04_flexbox_layout.html">
+                            <span class="lab-num">04</span>
+                            <span class="lab-title">Flexbox Alignments</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/05_positioning.html">
+                            <span class="lab-num">05</span>
+                            <span class="lab-title">Position Offsets</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/06_lago_di_armas.html">
+                            <span class="lab-num">06</span>
+                            <span class="lab-title">Lago Di Armas Card</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/07_media_queries.html">
+                            <span class="lab-num">07</span>
+                            <span class="lab-title">Media Queries Breakpoints</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/08_sigma_webdev.html">
+                            <span class="lab-num">08</span>
+                            <span class="lab-title">Sigma Developer Layout</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/09_grid_layout.html">
+                            <span class="lab-num">09</span>
+                            <span class="lab-title">CSS Grid Alignments</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/10_animations.html">
+                            <span class="lab-num">10</span>
+                            <span class="lab-title">Keyframe Translation</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/11_bouncing_ball.html">
+                            <span class="lab-num">11</span>
+                            <span class="lab-title">Bouncing Ball Physics</span>
+                        </button>
+                        <button class="lab-item" data-url="Development/exercises/12_object_fit.html">
+                            <span class="lab-num">12</span>
+                            <span class="lab-title">Image Object-Fit Modes</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right: Sandbox IFrame Preview -->
+                <div class="lab-preview-panel">
+                    <div class="preview-panel-header">
+                        <div class="browser-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="browser-address" id="browserAddress">Development/exercises/01_login_form.html</div>
+                        <a href="Development/exercises/01_login_form.html" target="_blank" id="launchLabBtn" class="btn-launch-external" title="Open in new tab">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                    <div class="iframe-container">
+                        <iframe id="labIframe" src="Development/exercises/01_login_form.html" title="Lab Sandbox Preview"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Skill Matrix</h2>
+                <p>Technical disciplines and design concepts mastered throughout the building of these items.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h4>Semantic HTML5</h4>
+                    <p>Clean structures, accessibility elements, form fields and validation structures.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Flexible Layouts</h4>
+                    <p>Flexbox grids, columns centering, relative space distribution, media query thresholds.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>CSS Grid Systems</h4>
+                    <p>Template alignments, gap definitions, coordinate spans, auto-filling structures.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Web Animation curves</h4>
+                    <p>Transitions, CSS animations, keyframe variables, bounce curves, elastic squashes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Drop a message for collaboration opportunities, queries, or web development discussions.</p>
+            </div>
+            <div class="contact-card">
+                <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">Name</label>
+                            <input type="text" id="contactName" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMsg">Message</label>
+                        <textarea id="contactMsg" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="contactSuccess" class="contact-success-msg">Message sent successfully! Thank you.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Developer Portfolio. Refined and enhanced with comprehensive styles.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

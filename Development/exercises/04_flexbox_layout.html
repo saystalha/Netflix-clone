@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox Playground</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 8px;
+        }
+        p.desc {
+            color: #94a3b8;
+            margin-bottom: 30px;
+            max-width: 600px;
+            text-align: center;
+            line-height: 1.6;
+        }
+        .controls {
+            margin-bottom: 24px;
+            display: flex;
+            gap: 15px;
+            background: #1e293b;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .btn {
+            background: #334155;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 14px;
+        }
+        .btn.active {
+            background: #38bdf8;
+            color: #0f172a;
+            font-weight: 600;
+        }
+        .flex-container {
+            display: flex;
+            width: 100%;
+            max-width: 800px;
+            height: 350px;
+            background: #1e293b;
+            border: 2px dashed rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            padding: 15px;
+            transition: all 0.3s;
+            justify-content: flex-start;
+        }
+        .flex-item {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #ec4899, #f43f5e);
+            border: 2px solid #fff;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Flexbox Alignment</h1>
+    <p class="desc">Interactive flex container demo representing the box-sizing and flex exercises. Toggle directions and alignment values below.</p>
+    
+    <div class="controls">
+        <button class="btn active" onclick="setDirection('row', this)">Row</button>
+        <button class="btn" onclick="setDirection('column', this)">Column</button>
+        <button class="btn" onclick="setJustify('flex-start', this)">Justify Start</button>
+        <button class="btn" onclick="setJustify('center', this)">Justify Center</button>
+        <button class="btn" onclick="setJustify('space-between', this)">Space Between</button>
+    </div>
+
+    <div class="flex-container" id="fContainer">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+    </div>
+
+    <script>
+        const container = document.getElementById('fContainer');
+        
+        function setDirection(dir, btn) {
+            container.style.flexDirection = dir;
+            updateActive(btn, 0, 1);
+        }
+
+        function setJustify(justify, btn) {
+            container.style.justifyContent = justify;
+            updateActive(btn, 2, 4);
+        }
+
+        function updateActive(btn, startIdx, endIdx) {
+            const btns = document.querySelectorAll('.btn');
+            for(let i = startIdx; i <= endIdx; i++) {
+                if (btns[i]) btns[i].classList.remove('active');
+            }
+            btn.classList.add('active');
+        }
+    </script>
+</body>
+</html>

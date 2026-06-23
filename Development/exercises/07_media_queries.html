@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Media Queries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            transition: background-color 0.4s;
+        }
+        h1 {
+            color: #fff;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+        p.info {
+            color: #cbd5e1;
+            text-align: center;
+            max-width: 500px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .grid-container {
+            display: flex;
+            gap: 20px;
+            width: 100%;
+            max-width: 800px;
+            transition: all 0.3s;
+        }
+        .grid-box {
+            flex: 1;
+            height: 150px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        
+        .status-badge {
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+
+        /* Responsive Breakpoints matching the exercise */
+        @media only screen and (max-width: 768px) {
+            body {
+                background-color: #1e1b4b; /* Deep Indigo background */
+            }
+            .grid-container {
+                flex-direction: column;
+            }
+            .status-badge {
+                background-color: #fb7185;
+                content: "Tablet / Mobile Layout";
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Responsive Media Queries</h1>
+    <p class="info">Resize the browser window width (or inspect & toggle device toolbar) to observe layout adjustments. At widths &le; 768px, the containers stack vertically and background changes.</p>
+    
+    <div class="status-badge" id="breakpointLabel">Current State: Desktop Grid</div>
+    
+    <div class="grid-container">
+        <div class="grid-box"><span style="color:#ec4899; margin-bottom:5px;">Box A</span><span>Flex Item</span></div>
+        <div class="grid-box"><span style="color:#3b82f6; margin-bottom:5px;">Box B</span><span>Flex Item</span></div>
+        <div class="grid-box"><span style="color:#10b981; margin-bottom:5px;">Box C</span><span>Flex Item</span></div>
+    </div>
+
+    <script>
+        function checkBreakpoint() {
+            const label = document.getElementById('breakpointLabel');
+            if (window.innerWidth <= 768) {
+                label.textContent = "Current State: Tablet / Mobile (< 768px)";
+            } else {
+                label.textContent = "Current State: Desktop (>= 768px)";
+            }
+        }
+        window.addEventListener('resize', checkBreakpoint);
+        checkBreakpoint();
+    </script>
+</body>
+</html>

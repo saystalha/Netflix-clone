@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model & Box Sizing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        p.subtitle {
+            color: #94a3b8;
+            margin-bottom: 40px;
+            max-width: 600px;
+            text-align: center;
+            line-height: 1.6;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .demo-card {
+            background: #1e293b;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 24px;
+            width: 400px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #f1f5f9;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 8px;
+        }
+        .box-wrapper {
+            background: #334155;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 250px;
+        }
+        .box {
+            width: 180px;
+            height: 180px;
+            border: 8px solid #f43f5e;
+            padding: 20px;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        .box1 {
+            box-sizing: content-box;
+            background-color: #38bdf8;
+            color: #0f172a;
+        }
+        .box2 {
+            box-sizing: border-box;
+            background-color: #10b981;
+            color: #0f172a;
+        }
+        .stats {
+            background: rgba(15, 23, 42, 0.5);
+            padding: 12px;
+            border-radius: 6px;
+            font-family: monospace;
+            font-size: 13px;
+        }
+        .stats span {
+            color: #f43f5e;
+        }
+        .stats em {
+            color: #38bdf8;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Box Model</h1>
+    <p class="subtitle">Comparing how <code>content-box</code> (default) vs <code>border-box</code> affects the actual computed width and height of an element when borders and padding are applied.</p>
+    
+    <div class="container">
+        <!-- content-box -->
+        <div class="demo-card">
+            <div class="card-title">content-box (Standard)</div>
+            <div class="box-wrapper">
+                <div class="box box1">
+                    Content Box
+                </div>
+            </div>
+            <div class="stats">
+                width: 180px; height: 180px;<br>
+                padding: 20px; border: 8px;<br>
+                <span>Actual Size: 236px x 236px</span><br>
+                <em>Formula: width + 2*(padding + border)</em>
+            </div>
+        </div>
+
+        <!-- border-box -->
+        <div class="demo-card">
+            <div class="card-title">border-box (Recommended)</div>
+            <div class="box-wrapper">
+                <div class="box box2">
+                    Border Box
+                </div>
+            </div>
+            <div class="stats">
+                width: 180px; height: 180px;<br>
+                padding: 20px; border: 8px;<br>
+                <span style="color: #10b981;">Actual Size: 180px x 180px</span><br>
+                <em>Formula: width = actual size (limits content)</em>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

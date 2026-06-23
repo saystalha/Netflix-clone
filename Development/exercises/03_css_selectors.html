@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Playground</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .selector-box {
+            background: #1e293b;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+        .code-title {
+            font-family: monospace;
+            font-size: 15px;
+            color: #f472b6;
+            margin-bottom: 12px;
+            background: rgba(15, 23, 42, 0.4);
+            padding: 8px 12px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+        .demo-area {
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 8px;
+            background: #334155;
+        }
+        
+        /* Selectors Demo style */
+        .demo-area p {
+            background-color: #10b981;
+            color: white;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        
+        /* The exact selector from the exercise */
+        .demo-area p:first-child {
+            background-color: #facc15;
+            color: #991b1b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Selectors & Pseudo-classes</h1>
+    
+    <div class="container">
+        <div class="selector-box">
+            <div class="code-title">div p:first-child { ... }</div>
+            <p style="color: #94a3b8; font-size: 14px; margin-bottom: 15px;">
+                Targets the first <code>&lt;p&gt;</code> element nested directly within a <code>&lt;div&gt;</code> container. The siblings are targeted by the standard <code>div p</code> rule.
+            </p>
+            <div class="demo-area">
+                <p>First Paragraph: I match div p:first-child (Yellow background, red text)</p>
+                <p>Second Paragraph: I match standard div p (Green background, white text)</p>
+                <p>Third Paragraph: I match standard div p (Green background, white text)</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
